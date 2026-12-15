@@ -21,9 +21,9 @@ The mid-tier: things developers build on.
 
 | Package | Description | Status |
 |---------|-------------|--------|
-| [featherbase](https://github.com/siraj-samsudeen/featherbase) | Metadata-driven app platform in TypeScript — Frappe's core ideas on React + Hono + Postgres, with AI-agent-first authoring. | In Progress |
-| [feather-flow](https://github.com/siraj-samsudeen/feather-flow) | Lightweight, config-driven data pipelines in Python — a full extract-transform-publish stack in one small package. | Active |
-| [feather-skills](https://github.com/siraj-samsudeen/feather-skills) | Agent workflow skills for Claude Code — brainstorm → spec → execute, gated at every step. Stack-agnostic. | Active |
+| [featherbase](https://github.com/feather-tools/featherbase) | Metadata-driven app platform in TypeScript — Frappe's core ideas on React + Hono + Postgres, with AI-agent-first authoring. | In Progress |
+| [feather-flow](https://github.com/feather-tools/feather-flow) | Lightweight, config-driven data pipelines in Python — a full extract-transform-publish stack in one small package. | Active |
+| [feather-skills](https://github.com/feather-tools/feather-skills) | Agent workflow skills for Claude Code — brainstorm → spec → execute, gated at every step. Stack-agnostic. | Active |
 
 ## Dev packages
 
@@ -31,11 +31,11 @@ Low-level packages and templates that support building with Feather.
 
 | Package | Description | Status |
 |---------|-------------|--------|
-| [feather-testing-core](https://github.com/siraj-samsudeen/feather-testing-core) | Phoenix Test-inspired fluent testing DSL for Playwright and RTL. Stack-agnostic. | Active |
-| [feather-testing-convex](https://github.com/siraj-samsudeen/feather-testing-convex) | Phoenix/Wallaby-inspired integration testing for React + Convex. | Active |
-| [feather-testing-postgres](https://github.com/siraj-samsudeen/feather-testing-postgres) | Phoenix-style SQL Sandbox testing for React + Hono + Postgres — per-test transaction rollback and full-stack component tests. | Active |
-| [feather-starter-convex](https://github.com/siraj-samsudeen/feather-starter-convex) | Production-ready SaaS starter for React + Convex + Vite. | In Progress |
-| [feather-example-app](https://github.com/siraj-samsudeen/feather-example-app) | Reference app showcasing the Feather ecosystem (Convex + Auth + testing DSL). | Active |
+| [feather-testing-core](https://github.com/feather-tools/feather-testing-core) | Phoenix Test-inspired fluent testing DSL for Playwright and RTL. Stack-agnostic. | Active |
+| [feather-testing-convex](https://github.com/feather-tools/feather-testing-convex) | Phoenix/Wallaby-inspired integration testing for React + Convex. | Active |
+| [feather-testing-postgres](https://github.com/feather-tools/feather-testing-postgres) | Phoenix-style SQL Sandbox testing for React + Hono + Postgres — per-test transaction rollback and full-stack component tests. | Active |
+| [feather-starter-convex](https://github.com/feather-tools/feather-starter-convex) | Production-ready SaaS starter for React + Convex + Vite. | In Progress |
+| [feather-example-app](https://github.com/feather-tools/feather-example-app) | Reference app showcasing the Feather ecosystem (Convex + Auth + testing DSL). | Active |
 
 ## Naming Convention
 
